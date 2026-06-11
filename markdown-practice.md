@@ -15,7 +15,7 @@ My mind **will always be** and *have always been* one of ~~the toppest among all
 3. Commit the changes with a meaningful message.
 4. Push the commit to GitHub.
 
-|Tool       |Purpose          |Link                                                                                |
+|Tool       |Purpose                |Link                                                                          |
 |-----------|-----------------------|------------------------------------------------------------------------------|
 |Epicgames  |Download Fortnite      |[epicgaes store](https://store.epicgames.com/p/fortnite)                      | 
 |ALX        |Learn Virtual Assistant|[ALX website](https://www.alxafrica.com/programme/virtual-assistant-programme)| 
